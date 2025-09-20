@@ -1,6 +1,6 @@
 import { createRouter, createWebHistory } from 'vue-router';
 import Home from '../Views/Home.vue';
-import Projects from '../views/Projects.vue';
+import Projects from '../Views/Projects.vue';
 import Contacts from '../Views/Contact.vue'
 
 const routes = [
