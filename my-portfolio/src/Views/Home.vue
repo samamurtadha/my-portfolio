@@ -1,6 +1,6 @@
 
 <script setup>
-import MyPic from '../assets/MyPic.jpg'
+import MyPic from '../assets/myPic.jpg'
 </script>
 
 <template>
@@ -11,12 +11,12 @@ import MyPic from '../assets/MyPic.jpg'
     <div>
       <img :src="MyPic" alt="my-picture"  class="my-pic">
 
-      <h1>I am Gona Hoshyar</h1>
-      <h3>Web Application Developer</h3>
+      <h1>I am Samaa murtadha</h1>
+      <h3>UX/UI Designer</h3>
 
       <div class="btns">
         <button class="hire-btn">Hire Me</button>
-        <button class="view-btn">View Work</button>
+        <button class="view-btn">View My Projects</button>
       </div>
     </div>
 
@@ -43,7 +43,7 @@ h1{
 }
 
 h3{
-  color: #357efd9a;
+  color: #d01bf09a;
 }
 
 .btns{
@@ -54,7 +54,7 @@ h3{
 }
 
 .hire-btn{
-  background-color: #357efd9a;
+  background-color: #d01bf09a;
   padding: 9px 19px;
   border: none;
   border-radius: 3px;
@@ -64,7 +64,7 @@ h3{
 }
 
 .hire-btn:hover{
-  background-color: #357efdcf;
+  background-color: #fd35f39a;
 }
 
 .view-btn{
@@ -77,7 +77,7 @@ h3{
 }
 
 .view-btn:hover{
-  background-color: #357efd9a;
+  background-color: #fd35f39a;
   border: none;
 }
 </style>
